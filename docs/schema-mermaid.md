@@ -94,3 +94,19 @@ flowchart TD
  Human --> Answer[Reponse immediate: quoi faire, numero, ordre, trace]
 ```
 Regle: mot-cle urgent = reponse immediate, sources differentes, hotel + general, jamais inventer numero/procedure, 112/18/15/17 si danger.
+
+## Night Audit 4-5 etoiles redraw
+```mermaid
+flowchart TD
+ PMS[PMS Opera Protel Mews] --> CSV[CSV Excel PDF]
+ POS[POS Micros Lightspeed] --> CSV
+ PAY[Paiement Ingenico Adyen Stripe] --> CSV
+ OTA[OTA Booking Expedia VCC] --> CSV
+ CSV --> MATCH[Exception Dashboard match room amount last4]
+ MATCH --> ERR[Erreurs: split payment TVA package room move duplicate]
+ ERR --> CHECK[Guided Close Checklist reason code]
+ CHECK --> HAND[Handover 6h45 FrontDesk Finance Housekeeping]
+ CHECK --> SAFE[Safety panic lone worker confirmation voids 3h]
+ SAFE --> MULTI[Multilingue FR EN IT ES RU AR DE PT]
+ HAND --> FIN[Financial Controller rapport propre]
+```

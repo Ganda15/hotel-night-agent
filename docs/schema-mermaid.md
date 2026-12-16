@@ -78,7 +78,7 @@ flowchart TD
  Security --> Verifier
  Verifier --> JEV
  JEV --> Human
- Human --> Answer["Reponse immediate"]
+ Human --> Answer["Reponse"]
 ```
 ## Night Audit redraw
 ```mermaid

@@ -45,3 +45,34 @@ flowchart TD
 ```
 ## 21 competences RNCP37827
 Data, IA, Produit, Confiance: 21/21 validees decembre 2026.
+
+## Mes 21 competences RNCP37827 — mindmap
+```mermaid
+mindmap
+  root((21 competences))
+    Data
+      Collecte
+      Nettoyage
+      SQL PostgreSQL
+      Pipelines
+      Parquet PySpark
+    IA
+      Machine learning
+      Deep learning bases
+      LLM prompts
+      RAG embeddings
+      Agents LangGraph
+      MCP A2A
+    Produit
+      API FastAPI
+      Frontend
+      Docker
+      Git GitHub Actions
+      Tests evaluation
+      Langfuse
+    Confiance
+      Guardrails
+      RGPD securite
+      Documentation
+      Presentation metier
+```

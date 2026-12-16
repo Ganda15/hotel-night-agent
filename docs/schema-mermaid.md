@@ -76,3 +76,21 @@ mindmap
       Documentation
       Presentation metier
 ```
+
+## Multi-agent keyword exact info
+```mermaid
+flowchart TD
+ Keyword[Mot-cle: night audit / incendie / securite / DAE / overbooking] --> Router
+ Router -->|A2A| HotelDocAgent[Documents hotel: procedure interne, PMS, journal]
+ Router -->|A2A| GeneralAgent[Info generale fiable: reglementation, pompiers, securite]
+ Router -->|A2A| AuditAgent[Night audit chiffres]
+ Router -->|A2A| SecurityAgent[Securite incendie DAE]
+ HotelDocAgent --> Verifier
+ GeneralAgent --> Verifier
+ AuditAgent --> Verifier
+ SecurityAgent --> Verifier
+ Verifier --> JEV[JEV: exact, source, urgent]
+ JEV --> Human[Validation humaine si risque]
+ Human --> Answer[Reponse immediate: quoi faire, numero, ordre, trace]
+```
+Regle: mot-cle urgent = reponse immediate, sources differentes, hotel + general, jamais inventer numero/procedure, 112/18/15/17 si danger.
